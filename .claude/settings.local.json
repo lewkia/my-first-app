@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(git:*)",
+      "Bash(npm:*)",
+      "Bash(docker:*)",
+      "Bash(code:*)",
+      "Bash(bun:*)",
+      "Bash(curl:*)",
+      "Bash(gh:*)",
+      "Bash(winget:*)",
+      "Bash(systeminfo:*)",
+      "Bash(shutdown:*)",
+      "Bash(wsl:*)",
+      "Bash(powershell:*)",
+      "Read(//c/Users/Pollux/AppData/Local/Programs/Microsoft VS Code/**)",
+      "Read(//c/Program Files/Microsoft VS Code/**)"
+    ]
+  }
+}
